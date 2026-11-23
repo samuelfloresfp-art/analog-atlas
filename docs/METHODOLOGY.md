@@ -1,4 +1,4 @@
-# Methodology — Analog Atlas
+# Methodology — Projeto Hermes
 
 Prose version of the "Theoretical basis" and "Method" sections of `#/sources`. Every citation below was checked in Crossref on 2026-11-14 (full list: `data/references.json`). The numbers in §2 come from the code and the data files. If they ever disagree, the code (`src/services/validation-score.js`, `data/nasa-endpoints.json`) is the source of truth, and the live page is generated from it.
 

@@ -6,7 +6,7 @@ Only items marked "verified" (checked 2026-11-14) are listed. The team must revi
 
 ## NASA Data
 
-Analog Atlas uses NASA open data to check every analog site and every community proposal.
+Projeto Hermes uses NASA open data to check every analog site and every community proposal.
 
 **From the challenge Resources tab:**
 - **NASA Earthdata Search / CMR** — proves that EMIT L2B minerals (EMITL2BMIN), SRTM (SRTMGL1), ASTER GDEM (ASTGTM) and HLS (HLSL30) data cover each site.

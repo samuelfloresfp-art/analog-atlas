@@ -3,7 +3,7 @@
   "id": "example-riachao",
   "example": true,
   "createdAt": "2026-11-14T12:00:00Z",
-  "nickname": "Analog Atlas team",
+  "nickname": "Projeto Hermes team",
   "form": {
    "planet": "moon",
    "mission": "rover",
@@ -39,7 +39,7 @@
   "id": "example-vale-da-lua",
   "example": true,
   "createdAt": "2026-11-14T12:00:00Z",
-  "nickname": "Analog Atlas team",
+  "nickname": "Projeto Hermes team",
   "form": {
    "planet": "mars",
    "mission": "rover",
@@ -75,7 +75,7 @@
   "id": "example-santa-marta",
   "example": true,
   "createdAt": "2026-11-14T12:00:00Z",
-  "nickname": "Analog Atlas team",
+  "nickname": "Projeto Hermes team",
   "form": {
    "planet": "moon",
    "mission": "rover",
@@ -111,7 +111,7 @@
   "id": "example-sao-miguel-tapuio",
   "example": true,
   "createdAt": "2026-11-14T12:00:00Z",
-  "nickname": "Analog Atlas team",
+  "nickname": "Projeto Hermes team",
   "form": {
    "planet": "mars",
    "mission": "rover",
@@ -147,7 +147,7 @@
   "id": "example-serra-capivara",
   "example": true,
   "createdAt": "2026-11-14T12:00:00Z",
-  "nickname": "Analog Atlas team",
+  "nickname": "Projeto Hermes team",
   "form": {
    "planet": "mars",
    "mission": "rover",
@@ -183,7 +183,7 @@
   "id": "example-catimbau",
   "example": true,
   "createdAt": "2026-11-14T12:00:00Z",
-  "nickname": "Analog Atlas team",
+  "nickname": "Projeto Hermes team",
   "form": {
    "planet": "moon",
    "mission": "base",
@@ -219,7 +219,7 @@
   "id": "example-serido",
   "example": true,
   "createdAt": "2026-11-14T12:00:00Z",
-  "nickname": "Analog Atlas team",
+  "nickname": "Projeto Hermes team",
   "form": {
    "planet": "mars",
    "mission": "landing",
@@ -255,7 +255,7 @@
   "id": "example-valle-luna-chile",
   "example": true,
   "createdAt": "2026-11-14T12:00:00Z",
-  "nickname": "Analog Atlas team",
+  "nickname": "Projeto Hermes team",
   "form": {
    "planet": "moon",
    "mission": "rover",
@@ -291,7 +291,7 @@
   "id": "example-payunia",
   "example": true,
   "createdAt": "2026-11-14T12:00:00Z",
-  "nickname": "Analog Atlas team",
+  "nickname": "Projeto Hermes team",
   "form": {
    "planet": "moon",
    "mission": "rover",
@@ -327,7 +327,7 @@
   "id": "example-ischigualasto",
   "example": true,
   "createdAt": "2026-11-14T12:00:00Z",
-  "nickname": "Analog Atlas team",
+  "nickname": "Projeto Hermes team",
   "form": {
    "planet": "mars",
    "mission": "rover",
@@ -363,7 +363,7 @@
   "id": "example-salar-atacama",
   "example": true,
   "createdAt": "2026-11-14T12:00:00Z",
-  "nickname": "Analog Atlas team",
+  "nickname": "Projeto Hermes team",
   "form": {
    "planet": "mars",
    "mission": "landing",
@@ -399,7 +399,7 @@
   "id": "example-pratinha",
   "example": true,
   "createdAt": "2026-11-14T12:00:00Z",
-  "nickname": "Analog Atlas team",
+  "nickname": "Projeto Hermes team",
   "form": {
    "planet": "moon",
    "mission": "base",

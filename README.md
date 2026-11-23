@@ -1,4 +1,4 @@
-# Analog Atlas — prototype (v2)
+# Projeto Hermes — prototype (v2)
 
 Prototype for the NASA Space Apps Challenge 2026 challenge *"Identify Earth Locations that Analog the Permanent Moon Base Locations and Mars"*.
 

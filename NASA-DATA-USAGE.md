@@ -1,4 +1,4 @@
-# NASA data used in Analog Atlas
+# NASA data used in Projeto Hermes
 
 For the "NASA Data" field of the Space Apps form. Machine-readable version (endpoints, CORS, thresholds, test date): `data/nasa-endpoints.json`.
 All sources were called for real on 2026-11-14. "Pre-computed" = fetched by `scripts/fetch_nasa_cache.py` and stored in `data/nasa-cache/` (so the demo works offline); "live" = also called from the browser for new coordinates or "Re-check with NASA data".
